@@ -2,11 +2,11 @@
 
 <p align="center">
   <a href="https://github.com/skykoderhere">
-    <img src="assets/avatar.png" width="115" height="115" alt="skye" style="border-radius: 50%; max-width: 100%; display: inline-block; vertical-align: middle;" />
+    <img src="assets/avatar.png" width="115" height="115" alt="sky" style="border-radius: 50%; max-width: 100%; display: inline-block; vertical-align: middle;" />
   </a>
 </p>
 
-# hey, i'm skye 🐾
+# hey, i'm sky 🐾
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3000&pause=1000&color=00B7FF&center=true&vCenter=true&width=750&lines=19yo+dev+%E2%80%A2+building+android+mods+%26+web+apps;lead+developer+%40pawjects+organisation;just+a+chill+guy+coding+clean+stuff;code+hard.+live+slow.+%F0%9F%8C%BF" alt="Typing SVG Banner" />
 
